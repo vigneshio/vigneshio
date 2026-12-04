@@ -7,7 +7,7 @@
   <img align="right" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Owl.png" width="180" title="hoot hoot. click to see what I shipped last night" alt="night owl" />
 </a>
 
-<p><em>Software Engineer (Data) · Chennai, India</em></p>
+<p><em>Software Engineer (Data & AI) · Chennai, India</em></p>
 
 <p><em>I build and secure the systems that store, catalog and search data.</em></p>
 
